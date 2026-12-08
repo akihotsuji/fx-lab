@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "id": "entry_fill_bar_v1",
+  "description": "約定時刻（fill_time_ms）と方向が一致するエントリーを対応づける。価格差が許容pip以内なら一致。仮説やパラメータを変えても、このファイルを差し替えない限り採点は同じ。",
+  "match": ["fill_time_ms", "direction"],
+  "price_tolerance_pips": 0.1
+}

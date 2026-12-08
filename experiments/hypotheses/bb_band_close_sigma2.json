@@ -1,0 +1,10 @@
+{
+  "id": "bb_band_close_sigma2",
+  "rule": "bb_band_close",
+  "description": "bb_band_close と同じ終値判定で、標準偏差の倍率だけ 2 にしたもの。データと採点は sigma 3 の試行と揃えて比べる。",
+  "parameters": {
+    "length": 20,
+    "sigma": 2.0,
+    "price": "close"
+  }
+}

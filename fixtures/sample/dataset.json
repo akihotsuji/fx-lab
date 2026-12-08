@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "sample-usdjpy-m5-synthetic",
+  "symbol": "USDJPY",
+  "source": "synthetic",
+  "source_detail": "リポジトリ同梱の合成系列。TradingViewやブローカーの配信ではない",
+  "timeframe": "M5",
+  "timeframe_ms": 300000,
+  "timezone": "UTC",
+  "bar_time_meaning": "open",
+  "bar_time_note": "bar_open_ms は5分足の始値時刻（区間の開始）。終値時刻は bar_open_ms + 300000。",
+  "pip_size": 0.01,
+  "candles": "usdjpy_m5_bars.csv",
+  "trades": "tradingview_trades.csv",
+  "trade_time_meaning": "fill_bar_open",
+  "order_processing": "next_bar_open",
+  "trade_time_note": "fill_time_ms は約定足の始値時刻であり、シグナルを出した足の始値時刻ではない。",
+  "notes": "合成データ。tv-matched はルールが次足始値で出す売りと一致させ、tv-unreproduced はルールが出せない買いにしてある。候補だけが出す買いが不一致として残る。実口座の履歴ではない。"
+}

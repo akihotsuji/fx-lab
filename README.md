@@ -46,6 +46,16 @@ python tools/compare_events.py logs/session/events.csv logs/session/replayed.csv
 
 `logs/session` は実際の保存先に置き換えます。時刻はUTCのUnixミリ秒です。CSV行の順序を維持し、同じ時刻のティックも順序を変更しません。
 
+## 足データでの候補ルール
+
+ローソク足と取引履歴の突合は、ティック再生とは別の手順です。リポジトリのルートで次を実行すると、合成のUSDJPY・5分足を読み、候補ルールを1件実行し、元のエントリーと比べます。
+
+```sh
+python tools/run_experiment.py
+```
+
+時刻はUTC、足の時刻は始値時刻です。シグナルは確定足の終値時刻、約定は次の足の始値です。条件・件数・不一致の足は `logs/trials/` に残ります。仮説だけを変えるときは `--set sigma=2` のようにし、データと `experiments/scoring.json` はそのまま使います。実データの列と配置先は [実験手順](docs/experiment-ja.md) を参照してください。同梱データは合成であり、TradingViewの配信ではありません。
+
 ## 構成
 
 - `src/main/java/`：APIに依存しない観測エンジン

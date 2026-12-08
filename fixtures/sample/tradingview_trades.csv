@@ -1,0 +1,3 @@
+trade_id,fill_time_ms,direction,fill_price
+tv-matched,1704073500000,sell,150.40
+tv-unreproduced,1704069600000,buy,150.00
